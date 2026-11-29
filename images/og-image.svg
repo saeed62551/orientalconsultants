@@ -137,7 +137,7 @@
     <!-- Card 3 -->
     <rect x="710" y="0" width="320" height="110" rx="12" fill="url(#cardGrad)" stroke="rgba(251, 191, 36, 0.3)" stroke-width="1.2" />
     <text x="734" y="38" font-family="'Plus Jakarta Sans', Roboto, sans-serif" font-size="17" font-weight="700" fill="#fbbf24">ERP &amp; Cloud Technology</text>
-    <text x="734" y="66" font-family="'Plus Jakarta Sans', Roboto, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1">QuikBok Desktop Enterprise &bull; Odoo ERP</text>
+    <text x="734" y="66" font-family="'Plus Jakarta Sans', Roboto, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1">QuickBooks Desktop Enterprise &bull; Odoo ERP</text>
     <text x="734" y="88" font-family="'Plus Jakarta Sans', Roboto, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1">Google Workspace &bull; Microsoft 365</text>
   </g>
 
