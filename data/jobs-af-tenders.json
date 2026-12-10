@@ -5,7 +5,7 @@
     "14:00 AFT",
     "20:00 AFT"
   ],
-  "lastSync": "2026-12-09T17:13:11.841Z",
+  "lastSync": "2026-12-10T18:46:35.571Z",
   "timezone": "Asia/Kabul (UTC+4:30)",
   "total": 7,
   "tenders": [
@@ -17,7 +17,7 @@
       "type": "goods",
       "locationCode": "kabul",
       "compliance": "Tier-3 Data Center Specification",
-      "deadline": "25 Dec 2026",
+      "deadline": "26 Dec 2026",
       "viewUrl": "https://jobs.af/tenders"
     },
     {
@@ -28,7 +28,7 @@
       "type": "consulting",
       "locationCode": "provinces",
       "compliance": "ISA 700 Compliant Audit & QR Asset Barcoding",
-      "deadline": "29 Dec 2026",
+      "deadline": "30 Dec 2026",
       "viewUrl": "https://jobs.af/tenders"
     },
     {
@@ -39,7 +39,7 @@
       "type": "goods",
       "locationCode": "provinces",
       "compliance": "ITU-T Standard Compliance",
-      "deadline": "02 Jan 2027",
+      "deadline": "03 Jan 2027",
       "viewUrl": "https://jobs.af/tenders"
     },
     {
@@ -50,7 +50,7 @@
       "type": "consulting",
       "locationCode": "kabul",
       "compliance": "MoF Tax Law Compliance",
-      "deadline": "06 Jan 2027",
+      "deadline": "07 Jan 2027",
       "viewUrl": "https://jobs.af/tenders"
     },
     {
@@ -61,7 +61,7 @@
       "type": "goods",
       "locationCode": "kabul",
       "compliance": "WHO-GMP Certified Pharmaceuticals & Equipment",
-      "deadline": "11 Jan 2027",
+      "deadline": "12 Jan 2027",
       "viewUrl": "https://jobs.af/tenders"
     },
     {
@@ -72,7 +72,7 @@
       "type": "works",
       "locationCode": "kabul",
       "compliance": "Civil Engineering Testing & Laboratory Standards",
-      "deadline": "15 Jan 2027",
+      "deadline": "16 Jan 2027",
       "viewUrl": "https://jobs.af/tenders"
     },
     {
@@ -83,7 +83,7 @@
       "type": "works",
       "locationCode": "kabul",
       "compliance": "Tier-1 Solar Panels & Lithium Battery Storage",
-      "deadline": "20 Jan 2027",
+      "deadline": "21 Jan 2027",
       "viewUrl": "https://jobs.af/tenders"
     }
   ]
