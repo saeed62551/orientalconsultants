@@ -275,7 +275,7 @@ function generateAlert() {
 
     <div class="footer">
       <div>Dispatched to <strong>${RECIPIENT_TO}</strong> &bull; Cc: <strong>${RECIPIENT_CC}</strong></div>
-      <div style="margin-top: 8px;">&copy; 2006 – 2026 Oriental Consultants Afghanistan. All rights reserved.</div>
+      <div style="margin-top: 8px;">&copy; 2007 – 2026 Oriental Consultants Afghanistan. All rights reserved.</div>
       <div style="margin-top: 6px;">
         <a href="https://www.ocafghan.com/afghan-tenders.html">AfghanTenders (همه داوطلبی ها)</a> &bull;
         <a href="https://www.ocafghan.com/acbar-rfps.html">ACBAR RFPs</a> &bull;

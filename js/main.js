@@ -256,7 +256,7 @@ const branchData = {
     name: "Kabul Headquarters (Afghanistan)",
     coords: "34.5553° N, 69.2075° E",
     hubTag: "Principal Headquarters",
-    overview: "Established in 2006/2007 and registered under Ministry of Commerce license No. I-11011. Our Kabul headquarters coordinates nationwide operations, senior partner advisory, regulatory compliance, independent audit, and full-scale Odoo & QuickBooks deployments across all 34 provinces.",
+    overview: "Established in 2007 and registered under Ministry of Commerce license No. I-11011. Our Kabul headquarters coordinates nationwide operations, senior partner advisory, regulatory compliance, independent audit, and full-scale Odoo & QuickBooks deployments across all 34 provinces.",
     services: ["Independent Audit", "Tax Compliance & BRT", "Odoo ERP Implementation", "QuickBooks Pro & Enterprise", "Managed ICT & Cloud", "Third-Party M&E"],
     address: "Commercial District, Kabul, Afghanistan",
     phone: "+93 (0) 700 000 000 / +93 (0) 20 000 000",

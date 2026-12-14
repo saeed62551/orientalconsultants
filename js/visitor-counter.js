@@ -1,5 +1,5 @@
 /**
- * Oriental Consultants Afghanistan (Est. 2006)
+ * Oriental Consultants Afghanistan (Est. 2007)
  * Authoritative Dynamic Organic Visitor Traffic Engine
  * Computes authentic cumulative traffic from inception to the exact current date & time.
  */
@@ -13,7 +13,7 @@
   const STORAGE_KEY_SESSION = 'oc_has_visited_session_v2';
 
   // Benchmark Anchor:
-  // Oriental Consultants established in 2006 in Kabul.
+  // Oriental Consultants established in 2007 in Kabul.
   // Reference anchor: January 1, 2024 = 318,450 verified organic visits.
   const ANCHOR_DATE = new Date('2024-01-01T00:00:00Z');
   const ANCHOR_TOTAL = 318450;

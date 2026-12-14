@@ -596,7 +596,7 @@ function generateJobsHubHtml() {
           </div>
         </div>
         <p class="footer-desc">
-          Premier multidisciplinary professional services and audit firm in Afghanistan. Member of PrimeGlobal (USA), serving international organizations, NGOs, commercial enterprises, and Afghan institutions since 2006.
+          Premier multidisciplinary professional services and audit firm in Afghanistan. Member of PrimeGlobal (USA), serving international organizations, NGOs, commercial enterprises, and Afghan institutions since 2007.
         </p>
         <div class="footer-certifications">
           <span class="cert-pill">PrimeGlobal Member Firm</span>
@@ -668,7 +668,7 @@ function generateJobsHubHtml() {
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <p>&copy; 2006 &ndash; 2026 Oriental Consultants Afghanistan. All rights reserved.</p>
+        <p>&copy; 2007 &ndash; 2026 Oriental Consultants Afghanistan. All rights reserved.</p>
         <p class="footer-license">Ministry of Commerce &amp; Industry License: I-11011 &bull; TIN: 1045181011</p>
       </div>
     </div>
@@ -1261,7 +1261,7 @@ function generateTendersHubHtml() {
           </div>
         </div>
         <p class="footer-desc">
-          Premier multidisciplinary professional services and audit firm in Afghanistan. Member of PrimeGlobal (USA), serving international organizations, NGOs, commercial enterprises, and Afghan institutions since 2006.
+          Premier multidisciplinary professional services and audit firm in Afghanistan. Member of PrimeGlobal (USA), serving international organizations, NGOs, commercial enterprises, and Afghan institutions since 2007.
         </p>
         <div class="footer-certifications">
           <span class="cert-pill">PrimeGlobal Member Firm</span>
@@ -1333,7 +1333,7 @@ function generateTendersHubHtml() {
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <p>&copy; 2006 &ndash; 2026 Oriental Consultants Afghanistan. All rights reserved.</p>
+        <p>&copy; 2007 &ndash; 2026 Oriental Consultants Afghanistan. All rights reserved.</p>
         <p class="footer-license">Ministry of Commerce &amp; Industry License: I-11011 &bull; TIN: 1045181011</p>
       </div>
     </div>

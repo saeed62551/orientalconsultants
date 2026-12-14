@@ -285,4 +285,10 @@
     <priority>0.50</priority>
   </url>
 
+  <url>
+    <loc>https://ocafghan.com/google-workspace.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>

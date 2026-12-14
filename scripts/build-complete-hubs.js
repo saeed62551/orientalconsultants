@@ -552,7 +552,7 @@ function generateJobsHubHtml() {
                 </p>
                 <div class="slide-stats-grid slide-stats-4col" style="grid-template-columns: repeat(4, 1fr); gap: 0.5rem;">
                   <div class="slide-stat-cell">
-                    <div class="slide-stat-val">Since 2006</div>
+                    <div class="slide-stat-val">Since 2007</div>
                     <div class="slide-stat-lbl">Heritage</div>
                   </div>
                   <div class="slide-stat-cell">
@@ -1113,7 +1113,7 @@ function generateTendersHubHtml() {
                 <div class="slide-subtitle">Partner with Oriental Consultants Afghanistan on Complex RFPs</div>
                 <div class="slide-divider"></div>
                 <p class="slide-desc">
-                  Leverage our 18+ years of countrywide track record, PrimeGlobal USA member status, and Ministry of Finance accreditations to submit winning consortium proposals for national and donor projects.
+                  Leverage our 19+ years of countrywide track record, PrimeGlobal USA member status, and Ministry of Finance accreditations to submit winning consortium proposals for national and donor projects.
                 </p>
                 <div class="slide-stats-grid slide-stats-4col" style="grid-template-columns: repeat(4, 1fr); gap: 0.5rem;">
                   <div class="slide-stat-cell">
