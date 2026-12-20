@@ -849,6 +849,11 @@
     <section class="main-hero-slider-section" id="home" role="region" aria-roledescription="carousel" aria-label="Oriental Consultants Afghanistan Provincial Showcase">
       <h1 class="visually-hidden">Oriental Consultants Afghanistan | Audit, Tax &amp; ERP in Kabul</h1>
 
+      <!-- Snowfall effect over main slider -->
+      <canvas id="heroSnowCanvas" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:12;"></canvas>
+      <script>
+      (function(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var c=document.getElementById('heroSnowCanvas');if(!c)return;var x=c.getContext('2d'),W,H,flakes=[];function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;}size();window.addEventListener('resize',size);for(var i=0;i<70;i++)flakes.push({x:Math.random()*2000,y:Math.random()*1200,r:Math.random()*2.2+0.8,s:Math.random()*1.1+0.4,d:Math.random()*1.4-0.7,o:Math.random()*0.55+0.35});(function tick(){x.clearRect(0,0,W,H);x.fillStyle='#fff';flakes.forEach(function(f){x.globalAlpha=f.o;x.beginPath();x.arc(f.x%W,f.y%H,f.r,0,6.283);x.fill();f.y+=f.s;f.x+=f.d+Math.sin(f.y/45)*0.35;if(f.y>H+5){f.y=-5;f.x=Math.random()*W;}if(f.x>W+5)f.x=-5;if(f.x<-5)f.x=W+5;});x.globalAlpha=1;requestAnimationFrame(tick);})();})();
+      </script>
       <!-- Slide Items Viewport -->
       <div class="hero-carousel-viewport" id="heroCarouselViewport">
         
